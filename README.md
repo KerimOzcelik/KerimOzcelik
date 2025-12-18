@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+## I'm Kerim, a computer engineering student based in Türkiye.
+
+## Technologies: C#, .NET (ASP.NET Core), Entity Framework Core, SQL Server, SQLite, HTML, CSS, Bootstrap, Git, GitHub, Python, OpenCV, and YOLO.
+
+## I aim to continuously improve by building projects from scratch.
+
+
+
 <!--
 **KerimOzcelik/KerimOzcelik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
